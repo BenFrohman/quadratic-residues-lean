@@ -1,5 +1,10 @@
 # Quadratic Residues Lean
 
+[![Kernel certificate](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/kernel-certificate.yml) [![Layout and headers](https://github.com/BenFrohman/./actions/workflows/layout.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/layout.yml) [![Lean Build](https://github.com/BenFrohman/./actions/workflows/lean-build.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/lean-build.yml) [![Lean CI](https://github.com/BenFrohman/./actions/workflows/lean-ci.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/lean-ci.yml) [![Lean header](https://github.com/BenFrohman/./actions/workflows/lean-header.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/lean-header.yml) [![Paper PDF](https://github.com/BenFrohman/./actions/workflows/paper-pdf.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/paper-pdf.yml) [![Auto-publish PDF to Zenodo](https://github.com/BenFrohman/./actions/workflows/zenodo-auto-publish.yml/badge.svg?branch=main)](https://github.com/BenFrohman/./actions/workflows/zenodo-auto-publish.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-brightgreen.svg)](https://orcid.org/0009-0006-7068-3718)
+
+Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID 0009-0006-7068-3718). Licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) and [CITATION.cff](CITATION.cff).
+
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `ff7d45b`, `leanprover/lean4:v4.14.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **2 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/quadratic-residues-lean/actions/runs/43937053385)).
