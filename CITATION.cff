@@ -11,3 +11,10 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/BenFrohman/."
 url: "https://github.com/BenFrohman/."
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24483572
+    description: 'Zenodo concept DOI (all versions): Classical Quadratic Residues: Summary and Connections to Residue Algebra Certificates and Sieve Barriers'
+  - type: doi
+    value: 10.5281/zenodo.24810595
+    description: 'Zenodo current version 1.1.1 (2026-12-03): Classical Quadratic Residues: Summary and Connections to Residue Algebra Certificates and Sieve Barriers'
